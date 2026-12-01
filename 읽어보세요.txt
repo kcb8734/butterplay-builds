@@ -1,17 +1,17 @@
-ButterPlay 1.0.163 (versionCode 164) — 구글 플레이 업로드용 AAB
+ButterPlay 1.0.165 (versionCode 166) — 구글 플레이 업로드용 AAB
 ================================================================
 
 ■ 파일
-  butterplay-1.0.163-164.aab
-  크기 57,939,766 bytes (약 55.3 MiB)
+  butterplay-1.0.165-166.aab
+  크기 58472211 bytes (약 55.8 MiB)
 
 ■ SHA-256
-  ccdc2751c661348853b40f5ee562f3808c493a8682d93d0230416f2724fcc62f
+  ceaf754db0e0df318cc15a9ad7dc33544c102c1e10c6fb60e0514abc651a8e9a
 
 ■ 패키지 정보
   package      com.butterplay.music
-  versionName  1.0.163
-  versionCode  164
+  versionName  1.0.165
+  versionCode  166
   minSdk       24
   targetSdk    36
   ABI          arm64-v8a, armeabi-v7a, x86_64
@@ -19,18 +19,24 @@ ButterPlay 1.0.163 (versionCode 164) — 구글 플레이 업로드용 AAB
 
 ■ 받는 방법 (로그인 불필요)
   아래 주소를 브라우저 주소창에 그대로 붙여넣기:
-  https://github.com/kcb8734/butterplay-builds/releases/download/v1.0.163/butterplay-1.0.163-164.aab
+  https://github.com/kcb8734/butterplay-builds/releases/download/v1.0.165/butterplay-1.0.165-166.aab
 
   또는 git:
   git clone https://github.com/kcb8734/butterplay-builds.git
 
 ■ 무결성 확인
   Windows PowerShell:
-    Get-FileHash .\butterplay-1.0.163-164.aab -Algorithm SHA256
+    Get-FileHash .\butterplay-1.0.165-166.aab -Algorithm SHA256
+  Windows 명령 프롬프트:
+    certutil -hashfile butterplay-1.0.165-166.aab SHA256
   macOS / Linux:
-    shasum -a 256 butterplay-1.0.163-164.aab
+    shasum -a 256 butterplay-1.0.165-166.aab
 
   결과가 위 SHA-256 과 같으면 정상입니다.
+
+■ 이번 버전에서 고친 것
+  로그인이 임의의 계정이 아니라 본인 Google·카카오 계정으로 연결됩니다.
+  자세한 내용은 README.md 를 보세요.
 
 ■ 이 파일은 구글 플레이 콘솔 업로드 전용입니다.
   기기에 직접 설치하려면 APK 가 필요하며, 이 저장소에는 없습니다.
