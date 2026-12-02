@@ -5,9 +5,9 @@ LFS), so a normal clone or the GitHub web download both give you the whole file.
 
 | File | Version | Version code | Size |
 |---|---|---|---|
-| `butterplay-1.0.167-168.aab` | 1.0.167 | 168 | 55.8 MB |
+| `butterplay-1.0.168-169.aab` | 1.0.168 | 169 | 55.8 MB |
 
-## What changed in 1.0.167
+## What changed in 1.0.168
 
 This build carries all three fixes reported so far. The first two shipped once
 before as 1.0.166; they are included here as well, so this one bundle is enough.
@@ -41,7 +41,7 @@ sha256sum -c SHA256SUMS.txt
 Expected:
 
 ```
-81954466c369efe729988f990316eb562c5c0f3b9802e4f275e483d1831488e6  butterplay-1.0.167-168.aab
+b1c6c006d25c4325fa2b838cd12a73c43c149b30bca1d13d20ab464996f19290  butterplay-1.0.168-169.aab
 ```
 
 ## Install for closed testing
@@ -51,5 +51,6 @@ Play re-signs the bundle with its own key, so this file is **not** installable o
 a device directly — that is expected, and it is also why a sideloaded APK and a
 Play install cannot replace one another.
 
-versionCode 168 is higher than the previous upload's 167, so Play accepts it as
-an update.
+versionCode 169 is unchanged in content from 168 but carries a higher code,
+because 168 was uploaded twice by mistake and Play has already consumed it. Play
+refuses a versionCode it has seen before, so re-uploading 168 would be rejected.
