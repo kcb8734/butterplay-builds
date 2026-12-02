@@ -1,42 +1,28 @@
-ButterPlay 1.0.165 (versionCode 166) — 구글 플레이 업로드용 AAB
-================================================================
+버터플레이 1.0.166 (빌드 167) — 테스트 배포본
+==========================================
 
-■ 파일
-  butterplay-1.0.165-166.aab
-  크기 58472211 bytes (약 55.8 MiB)
+받을 파일
+  butterplay-1.0.166-167.aab   (55.8 MB)
 
-■ SHA-256
-  ceaf754db0e0df318cc15a9ad7dc33544c102c1e10c6fb60e0514abc651a8e9a
+올리는 곳
+  Play Console → 테스트 → 비공개 테스트 → 새 버전 만들기 → 이 파일 선택
 
-■ 패키지 정보
-  package      com.butterplay.music
-  versionName  1.0.165
-  versionCode  166
-  minSdk       24
-  targetSdk    36
-  ABI          arm64-v8a, armeabi-v7a, x86_64
-  서명 인증서   SHA-256 ceb501256010e6f34bf234798e463d71e7cea7abe22a49fc4ad6357e8dd8fcdc
+이번에 고친 것
+  1. 앨범 이미지가 사라지던 문제
+     - 커버를 R2에 올리다 실패하면 그냥 버려져서 기본 이미지로 보였습니다.
+       이제 실패하면 Supabase Storage에 다시 올려서 이미지를 지키고,
+       둘 다 실패하면 "앨범 이미지를 저장하지 못했습니다"라고 알려줍니다.
+     - 업로드 화면에서 기본 배경을 골랐을 때도 그 이미지가 실제로
+       전송되도록 고쳤습니다(이전에는 전송되지 않았습니다).
 
-■ 받는 방법 (로그인 불필요)
-  아래 주소를 브라우저 주소창에 그대로 붙여넣기:
-  https://github.com/kcb8734/butterplay-builds/releases/download/v1.0.165/butterplay-1.0.165-166.aab
+  2. 크리에이터명이 '버터러버'로 바뀌던 문제
+     - 업로드 화면의 이름 칸이 '버터러버'로 미리 채워져 있어서, 그대로 두면
+       그 이름으로 등록됐습니다. 이제 빈 칸으로 시작하고 로그인한 계정의
+       닉네임이 자동으로 들어갑니다.
 
-  또는 git:
-  git clone https://github.com/kcb8734/butterplay-builds.git
+무결성 확인
+  sha256sum -c SHA256SUMS.txt
 
-■ 무결성 확인
-  Windows PowerShell:
-    Get-FileHash .\butterplay-1.0.165-166.aab -Algorithm SHA256
-  Windows 명령 프롬프트:
-    certutil -hashfile butterplay-1.0.165-166.aab SHA256
-  macOS / Linux:
-    shasum -a 256 butterplay-1.0.165-166.aab
-
-  결과가 위 SHA-256 과 같으면 정상입니다.
-
-■ 이번 버전에서 고친 것
-  로그인이 임의의 계정이 아니라 본인 Google·카카오 계정으로 연결됩니다.
-  자세한 내용은 README.md 를 보세요.
-
-■ 이 파일은 구글 플레이 콘솔 업로드 전용입니다.
-  기기에 직접 설치하려면 APK 가 필요하며, 이 저장소에는 없습니다.
+주의
+  이 파일은 기기에 직접 설치하는 용도가 아닙니다. Play가 자체 키로 다시
+  서명하기 때문에, 이미 설치된 앱 위에 덮어쓸 수 없습니다(정상입니다).
